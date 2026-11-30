@@ -1,15 +1,18 @@
 # Parsa Haghighat
 
-**Head of Rapid Product Development at AroBus · Full-Stack & Backend Engineer · M.Sc. Data Science Student**
+**Head of Rapid Product Development · Full-Stack & Backend Engineer · M.Sc. Data Science Student**
 
-I’m a computer science graduate and a data science master’s student at Shahid Beheshti University. I lead rapid product development and technical direction at AroBus, taking ideas from planning through production. My engineering work spans backend services, APIs, full-stack applications, and the infrastructure that runs them.
+I lead rapid product development and technical direction, build backend services and full-stack applications, and manage deployments and production infrastructure. My academic interests include machine learning, algorithms, combinatorics, and operating systems.
 
-## What I do
+## Roles & skills
 
-- Build backend services and APIs, design microservices and event-driven systems, and manage production deployments.
-- Work across the stack with TypeScript and Python. At SpaceOMID, I worked with FastAPI and Amazon S3 as a backend developer.
-- Study data science, with a focus on machine learning, statistical analysis, and data engineering. I’m also interested in algorithms, combinatorics, and how operating systems and compilers work.
-- Teach programming and computational problem-solving. I co-founded SRCPC, my university’s first ICPC-style programming competition, and led its scientific team, helping develop problems and prepare the contest.
+| Area | What I do |
+| --- | --- |
+| Product engineering | Lead rapid product development and guide technical decisions from planning through release. |
+| Backend & full-stack engineering | Build APIs and web applications, and design microservices and event-driven systems. |
+| DevOps | Manage deployment workflows and production infrastructure. |
+| Data science | Apply statistical analysis and machine learning, and study data engineering. |
+| Programming education | Teach programming and algorithmic problem-solving. Co-founded SRCPC, an ICPC-style programming competition, and led its scientific team. |
 
 ## Technologies
 
@@ -36,6 +39,37 @@ I’m a computer science graduate and a data science master’s student at Shahi
 ![Amazon S3](https://img.shields.io/badge/Amazon%20S3-3F6426?logo=amazons3&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-1565C0?logo=docker&logoColor=white)
 
+## Honors & awards
+
+| Competition | Result |
+| --- | --- |
+| RoboCup Asia-Pacific 2017 | **1st place** in the Rescue Simulation League and **1st place** in the Rescue Simulation ADF Technical Challenge |
+| RoboCup 2017 | **5th place** in the Rescue Simulation League |
+| IranOpen 2017 | **2nd place** in the Rescue Simulation League |
+| IranOpen 2016 | **5th place** in the Rescue-B League |
+
+## Licenses & certifications
+
+| Certificate | Issuer | Issued |
+| --- | --- | --- |
+| Data Engineering on AWS | ![Amazon Web Services](https://img.shields.io/badge/Amazon%20Web%20Services-232F3E) | Sep 2026 |
+| Linux Commands and Shell Scripting | ![IBM](https://img.shields.io/badge/IBM-052FAD) | Mar 2026 |
+| Operating Systems | ![Google](https://img.shields.io/badge/Google-1967D2) | Mar 2026 |
+| Model Context Protocol: Advanced Topics | ![Anthropic](https://img.shields.io/badge/Anthropic-5C4033) | Mar 2026 |
+| Introduction to Model Context Protocol (MCP) | ![Anthropic](https://img.shields.io/badge/Anthropic-5C4033) | Mar 2026 |
+| Claude 101 | ![Anthropic](https://img.shields.io/badge/Anthropic-5C4033) | Mar 2026 |
+| Claude Code in Action | ![Anthropic](https://img.shields.io/badge/Anthropic-5C4033) | Mar 2026 |
+| Introduction to Psychology | ![Yale University](https://img.shields.io/badge/Yale%20University-00356B) | Mar 2025 |
+| Data Cleaning | ![Kaggle](https://img.shields.io/badge/Kaggle-006D8F) | Dec 2024 |
+| Machine Learning Specialization | ![Stanford University](https://img.shields.io/badge/Stanford%20University-8C1515) | Dec 2024 |
+| Unsupervised Learning, Recommenders, Reinforcement Learning | ![DeepLearning.AI](https://img.shields.io/badge/DeepLearning.AI-A12338) | Dec 2024 |
+| Advanced Learning Algorithms | ![DeepLearning.AI](https://img.shields.io/badge/DeepLearning.AI-A12338) | Dec 2024 |
+| Supervised Machine Learning: Regression and Classification | ![DeepLearning.AI](https://img.shields.io/badge/DeepLearning.AI-A12338) | Nov 2024 |
+| Foundations of Project Management | ![Google](https://img.shields.io/badge/Google-1967D2) | Sep 2023 |
+| SQL | ![Kaggle](https://img.shields.io/badge/Kaggle-006D8F) | Oct 2021 |
+
+[View the certification list on LinkedIn](https://www.linkedin.com/in/parsahaqiqat/details/certifications/)
+
 ## Connect
 
-📍 Tehran, Iran · [LinkedIn](https://www.linkedin.com/in/parsahaqiqat/) · [Telegram](https://t.me/parsahaqiqat) · [Email](mailto:parsahaqiqat@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/parsahaqiqat/) · [Telegram](https://t.me/parsahaqiqat) · [Email](mailto:parsahaqiqat@gmail.com)
